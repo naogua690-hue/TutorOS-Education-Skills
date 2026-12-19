@@ -34,4 +34,4 @@ python vendor/quick_validate.py paper-designer
 python vendor/quick_validate.py education-skill-creator
 ~~~
 
-[来源与集成说明](SOURCES.md) 中的界面操作仅适用于原应用。[分层教学](vendor/differentiated-instruction/SKILL.md)和[测验生成](vendor/quiz-generator/SKILL.md)来自 SkillMedev，见[许可](vendor/LICENSE-toolkit)。校验脚本的许可见 [LICENSE-openai](vendor/LICENSE-openai)。自有内容暂未授予对外使用许可。
+[来源与集成说明](SOURCES.md) 中的界面操作仅适用于原应用。[分层教学](vendor/differentiated-instruction/SKILL.md)和[测验生成](vendor/quiz-generator/SKILL.md)来自 SkillMedev，见[许可](vendor/LICENSE-toolkit)。校验脚本的许可见 [LICENSE-openai](vendor/LICENSE-openai)。本项目自有内容采用 [MIT 许可证](LICENSE)。第三方组件和资料沿用各自随附的许可。
